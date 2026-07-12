@@ -1,0 +1,6 @@
+{
+  "name": "Peluquería D' Carol",
+  "description": "Sitio web de Peluquería D' Carol con información de servicios de estilismo, coloración, manicura y reservas interactivas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
